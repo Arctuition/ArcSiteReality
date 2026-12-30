@@ -1,0 +1,32 @@
+material {
+    name : fence,
+    shadingModel : lit,
+    blending : opaque,
+    doubleSided : false,
+    flipUV : false,
+    parameters : [
+        { type : sampler2d, name : baseColorMap },
+        { type : sampler2d, name : normalMap },
+        { type : sampler2d, name : metallicRoughnessMap },
+        { type : float4, name : baseColorFactor },
+        { type : float, name : metallicFactor },
+        { type : float, name : roughnessFactor },
+        { type : float4, name : highlight }
+    ],
+    requires : [ uv0 ]
+}
+
+fragment {
+    void material(inout MaterialInputs material) {
+        vec2 uv = getUV0();
+        material.normal = texture(materialParams_normalMap, uv).xyz * 2.0 - 1.0;
+        prepareMaterial(material);
+        vec4 color = texture(materialParams_baseColorMap, uv) * materialParams.baseColorFactor;
+        color.rgb = mix(color.rgb, materialParams.highlight.rgb, materialParams.highlight.a);
+        material.baseColor = color;
+        vec4 mr = texture(materialParams_metallicRoughnessMap, uv);
+        material.roughness = mr.g * materialParams.roughnessFactor;
+        // There is no reflection map, and full metal would be black without one.
+        material.metallic = min(mr.b * materialParams.metallicFactor, 0.5);
+    }
+}

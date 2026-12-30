@@ -1,0 +1,22 @@
+material {
+    name : camera,
+    shadingModel : unlit,
+    vertexDomain : device,
+    blending : opaque,
+    depthWrite : false,
+    depthCulling : false,
+    culling : none,
+    flipUV : false,
+    parameters : [ { type : samplerExternal, name : cameraTexture } ],
+    requires : [ uv0 ]
+}
+
+fragment {
+    void material(inout MaterialInputs material) {
+        prepareMaterial(material);
+        // The view tone maps linearly, so undoing sRGB here shows the camera image unchanged.
+        vec3 c = texture(materialParams_cameraTexture, getUV0()).rgb;
+        vec3 linear = mix(c / 12.92, pow((c + 0.055) / 1.055, vec3(2.4)), step(vec3(0.04045), c));
+        material.baseColor = vec4(linear, 1.0);
+    }
+}

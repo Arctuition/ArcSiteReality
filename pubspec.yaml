@@ -1,0 +1,22 @@
+name: arcsite_reality
+description: ArcSite AR features as a Flutter plugin. AR Fence on iOS and Android.
+version: 0.1.0
+publish_to: none
+homepage: https://github.com/Arctuition/ArcSiteReality
+
+environment:
+  sdk: ^3.8.0
+  flutter: ">=3.35.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.arcsite.reality
+        pluginClass: ArcSiteRealityPlugin
+      ios:
+        pluginClass: ArcSiteRealityPlugin

@@ -1,0 +1,16 @@
+// Invisible ground that only darkens where the fence casts a shadow.
+material {
+    name : shadow,
+    shadingModel : unlit,
+    blending : transparent,
+    culling : none,
+    shadowMultiplier : true,
+    parameters : [ { type : float, name : strength } ]
+}
+
+fragment {
+    void material(inout MaterialInputs material) {
+        prepareMaterial(material);
+        material.baseColor = vec4(0.0, 0.0, 0.0, materialParams.strength);
+    }
+}

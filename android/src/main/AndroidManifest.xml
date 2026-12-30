@@ -1,0 +1,21 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.CAMERA" />
+    <!-- Devices without AR keep the app: isFenceSupported() says no there. -->
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <uses-feature android:name="android.hardware.camera.ar" android:required="false" />
+
+    <application>
+        <meta-data android:name="com.google.ar.core" android:value="optional" />
+        <!-- Handles every configuration change itself: made again, it would lose the AR session and the fence. -->
+        <activity
+            android:name="com.arcsite.reality.ar.ArFenceActivity"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboardHidden|density|uiMode|keyboard|navigation|fontScale|locale|layoutDirection|colorMode|mcc|mnc|touchscreen|fontWeightAdjustment|grammaticalGender"
+            android:exported="false"
+            android:theme="@style/ArcSiteReality.Theme" />
+        <provider
+            android:name="com.arcsite.reality.ar.PhotoProvider"
+            android:authorities="${applicationId}.arcsite.reality.photos"
+            android:exported="false"
+            android:grantUriPermissions="true" />
+    </application>
+</manifest>

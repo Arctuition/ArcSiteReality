@@ -1,0 +1,28 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-feature android:glEsVersion="0x00030000" android:required="true" />
+
+    <!-- The camera permission and the ARCore entry come from ../android. -->
+    <application
+        android:allowBackup="false"
+        android:label="AR Fence Proto"
+        android:theme="@style/AppTheme">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".FieldTestActivity"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboardHidden|density|uiMode|keyboard|navigation|fontScale|locale|layoutDirection|colorMode"
+            android:exported="false"
+            android:theme="@style/AppTheme.Full" />
+        <activity
+            android:name=".PreviewActivity"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboardHidden|density|uiMode|keyboard|navigation|fontScale|locale|layoutDirection|colorMode"
+            android:exported="false"
+            android:theme="@style/AppTheme.Full" />
+    </application>
+</manifest>

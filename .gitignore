@@ -1,0 +1,8 @@
+.DS_Store
+.dart_tool/
+.build/
+.swiftpm/
+build/
+pubspec.lock
+xcuserdata/
+DerivedData/

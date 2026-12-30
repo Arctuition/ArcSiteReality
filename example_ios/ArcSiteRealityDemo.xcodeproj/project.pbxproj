@@ -1,0 +1,368 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		3B7E0C5A91D24F68A0C1E7D2 /* cl-res--black--4ft.kit in Resources */ = {isa = PBXBuildFile; fileRef = 8F2A6D4310BE4C97B5E3A9F1 /* cl-res--black--4ft.kit */; };
+		CE5738E4B629BB605955FFCA /* DemoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1DBE4AA2C48CF75CE6C7B98F /* DemoApp.swift */; };
+		FC89C39787D32DE1F61F257B /* ArcSiteRealityKit in Frameworks */ = {isa = PBXBuildFile; productRef = 6AE3F4980A2FE614AC448C22 /* ArcSiteRealityKit */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		184CB8465180ADE35B96AB5E /* ArcSiteRealityDemo.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = ArcSiteRealityDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1DBE4AA2C48CF75CE6C7B98F /* DemoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoApp.swift; sourceTree = "<group>"; };
+		8F2A6D4310BE4C97B5E3A9F1 /* cl-res--black--4ft.kit */ = {isa = PBXFileReference; path = "cl-res--black--4ft.kit"; sourceTree = "<group>"; };
+		D47687E7FA4EABFA29008FC5 /* ArcSiteRealityKit */ = {isa = PBXFileReference; lastKnownFileType = folder; name = ArcSiteRealityKit; path = ../ios/ArcSiteRealityKit; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7A5D15455DB589BC441FEC55 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FC89C39787D32DE1F61F257B /* ArcSiteRealityKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		5C90E1B7D3A84261F7B02C6E /* kit */ = {
+			isa = PBXGroup;
+			children = (
+				8F2A6D4310BE4C97B5E3A9F1 /* cl-res--black--4ft.kit */,
+			);
+			name = kit;
+			path = ../android/src/test/resources/kit;
+			sourceTree = "<group>";
+		};
+		797AB198B21FF38D4AA7DB61 /* Demo */ = {
+			isa = PBXGroup;
+			children = (
+				1DBE4AA2C48CF75CE6C7B98F /* DemoApp.swift */,
+			);
+			path = Demo;
+			sourceTree = "<group>";
+		};
+		85DF9D8FAD8BF1D5D2AFAE12 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				D47687E7FA4EABFA29008FC5 /* ArcSiteRealityKit */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		8B6422FE3154DA55655DC9A8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				184CB8465180ADE35B96AB5E /* ArcSiteRealityDemo.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F44093D64CD3B08F116A94F4 = {
+			isa = PBXGroup;
+			children = (
+				797AB198B21FF38D4AA7DB61 /* Demo */,
+				5C90E1B7D3A84261F7B02C6E /* kit */,
+				85DF9D8FAD8BF1D5D2AFAE12 /* Packages */,
+				8B6422FE3154DA55655DC9A8 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1401CC647AB295229286BCF5 /* ArcSiteRealityDemo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1A9FA102D6051F28440A1D0F /* Build configuration list for PBXNativeTarget "ArcSiteRealityDemo" */;
+			buildPhases = (
+				A5E23FB5E43DDB8DC7E3EC04 /* Sources */,
+				E4A1579C26F04B3D8D6C70B5 /* Resources */,
+				7A5D15455DB589BC441FEC55 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ArcSiteRealityDemo;
+			packageProductDependencies = (
+				6AE3F4980A2FE614AC448C22 /* ArcSiteRealityKit */,
+			);
+			productName = ArcSiteRealityDemo;
+			productReference = 184CB8465180ADE35B96AB5E /* ArcSiteRealityDemo.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0E170CE04C9B7F8EF3A121DD /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					1401CC647AB295229286BCF5 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = EBAC1B6D85BEFF02563D629F /* Build configuration list for PBXProject "ArcSiteRealityDemo" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = F44093D64CD3B08F116A94F4;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				3DA0399C74D93333103AB571 /* XCLocalSwiftPackageReference "../ios/ArcSiteRealityKit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 8B6422FE3154DA55655DC9A8 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1401CC647AB295229286BCF5 /* ArcSiteRealityDemo */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E4A1579C26F04B3D8D6C70B5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3B7E0C5A91D24F68A0C1E7D2 /* cl-res--black--4ft.kit in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A5E23FB5E43DDB8DC7E3EC04 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CE5738E4B629BB605955FFCA /* DemoApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		45B6352E163C3B297D720E9A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		57FCCE1623AB268BD6BEE242 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		65327D2B2C4C6E5A61E45FAF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "AR Demo";
+				INFOPLIST_KEY_NSCameraUsageDescription = "The camera shows your yard so you can place fence posts in it.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Saves the location photos you take to your library.";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiredDeviceCapabilities = arkit;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.arcsite.reality.demo;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		DD155DFDCCAEDAE60E213133 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "AR Demo";
+				INFOPLIST_KEY_NSCameraUsageDescription = "The camera shows your yard so you can place fence posts in it.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Saves the location photos you take to your library.";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiredDeviceCapabilities = arkit;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.arcsite.reality.demo;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1A9FA102D6051F28440A1D0F /* Build configuration list for PBXNativeTarget "ArcSiteRealityDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				65327D2B2C4C6E5A61E45FAF /* Debug */,
+				DD155DFDCCAEDAE60E213133 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		EBAC1B6D85BEFF02563D629F /* Build configuration list for PBXProject "ArcSiteRealityDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				57FCCE1623AB268BD6BEE242 /* Debug */,
+				45B6352E163C3B297D720E9A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		3DA0399C74D93333103AB571 /* XCLocalSwiftPackageReference "../ios/ArcSiteRealityKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../ios/ArcSiteRealityKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		6AE3F4980A2FE614AC448C22 /* ArcSiteRealityKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ArcSiteRealityKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 0E170CE04C9B7F8EF3A121DD /* Project object */;
+}

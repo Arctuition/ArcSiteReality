@@ -1,0 +1,14 @@
+material {
+    name : overlay,
+    shadingModel : unlit,
+    blending : transparent,
+    culling : none,
+    parameters : [ { type : float4, name : color } ]
+}
+
+fragment {
+    void material(inout MaterialInputs material) {
+        prepareMaterial(material);
+        material.baseColor = vec4(materialParams.color.rgb * materialParams.color.a, materialParams.color.a);
+    }
+}
